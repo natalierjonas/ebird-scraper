@@ -1,6 +1,39 @@
 {
-  "timestamp": "2026-11-29T14:53:51.011832Z",
+  "timestamp": "2026-11-29T23:37:13.202463Z",
   "hotspot_id": "L197353",
-  "observation_count": 0,
-  "observations": []
+  "observation_count": 2,
+  "observations": [
+    {
+      "species_common_name": "Black Skimmer",
+      "species_scientific_name": "Rynchops niger",
+      "species_code": "blkski",
+      "location_name": "Sandy Hook",
+      "location_id": "L197353",
+      "latitude": 40.4392518,
+      "longitude": -73.9869263,
+      "observation_date": "2026-11-29 12:08",
+      "observation_reviewed": false,
+      "observation_valid": false,
+      "observer_id": "Unknown",
+      "subspecies_common_name": "S414040922",
+      "how_many": 3,
+      "checklist_id": "S414040922"
+    },
+    {
+      "species_common_name": "Lark Sparrow",
+      "species_scientific_name": "Chondestes grammacus",
+      "species_code": "larspa",
+      "location_name": "Sandy Hook",
+      "location_id": "L197353",
+      "latitude": 40.4392518,
+      "longitude": -73.9869263,
+      "observation_date": "2026-11-29 06:55",
+      "observation_reviewed": false,
+      "observation_valid": false,
+      "observer_id": "Unknown",
+      "subspecies_common_name": "S414112513",
+      "how_many": 1,
+      "checklist_id": "S414112513"
+    }
+  ]
 }
