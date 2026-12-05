@@ -1,24 +1,8 @@
 {
-  "timestamp": "2026-12-04T12:31:20.546533Z",
+  "timestamp": "2026-12-05T00:30:41.176969Z",
   "hotspot_id": "L197353",
-  "observation_count": 2,
+  "observation_count": 1,
   "observations": [
-    {
-      "species_common_name": "Olive-sided Flycatcher",
-      "species_scientific_name": "Contopus cooperi",
-      "species_code": "olsfly",
-      "location_name": "Sandy Hook",
-      "location_id": "L197353",
-      "latitude": 40.4392518,
-      "longitude": -73.9869263,
-      "observation_date": "2026-12-03 09:00",
-      "observation_reviewed": false,
-      "observation_valid": false,
-      "observer_id": "Unknown",
-      "subspecies_common_name": "S414857702",
-      "how_many": 1,
-      "checklist_id": "S414857702"
-    },
     {
       "species_common_name": "Lark Sparrow",
       "species_scientific_name": "Chondestes grammacus",
