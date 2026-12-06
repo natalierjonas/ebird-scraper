@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-06T05:23:26.605328Z",
+  "timestamp": "2026-12-06T15:02:44.836939Z",
   "hotspot_id": "L197353",
-  "observation_count": 3,
+  "observation_count": 2,
   "observations": [
     {
       "species_common_name": "Royal Tern",
@@ -34,22 +34,6 @@
       "subspecies_common_name": "S415230490",
       "how_many": 1,
       "checklist_id": "S415230490"
-    },
-    {
-      "species_common_name": "Lark Sparrow",
-      "species_scientific_name": "Chondestes grammacus",
-      "species_code": "larspa",
-      "location_name": "Sandy Hook",
-      "location_id": "L197353",
-      "latitude": 40.4392518,
-      "longitude": -73.9869263,
-      "observation_date": "2026-11-29 06:55",
-      "observation_reviewed": true,
-      "observation_valid": true,
-      "observer_id": "Unknown",
-      "subspecies_common_name": "S414112513",
-      "how_many": 1,
-      "checklist_id": "S414112513"
     }
   ]
 }
