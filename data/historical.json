@@ -254808,5 +254808,44 @@
         "checklist_id": "S415230490"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-07T05:46:07.702247Z",
+    "hotspot_id": "L197353",
+    "observation_count": 2,
+    "observations": [
+      {
+        "species_common_name": "Royal Tern",
+        "species_scientific_name": "Thalasseus maximus",
+        "species_code": "royter1",
+        "location_name": "Sandy Hook",
+        "location_id": "L197353",
+        "latitude": 40.4392518,
+        "longitude": -73.9869263,
+        "observation_date": "2026-12-05 09:02",
+        "observation_reviewed": true,
+        "observation_valid": true,
+        "observer_id": "Unknown",
+        "subspecies_common_name": "S415338531",
+        "how_many": 1,
+        "checklist_id": "S415338531"
+      },
+      {
+        "species_common_name": "Royal Tern",
+        "species_scientific_name": "Thalasseus maximus",
+        "species_code": "royter1",
+        "location_name": "Sandy Hook",
+        "location_id": "L197353",
+        "latitude": 40.4392518,
+        "longitude": -73.9869263,
+        "observation_date": "2026-12-05 08:49",
+        "observation_reviewed": true,
+        "observation_valid": true,
+        "observer_id": "Unknown",
+        "subspecies_common_name": "S415230490",
+        "how_many": 1,
+        "checklist_id": "S415230490"
+      }
+    ]
   }
 ]
