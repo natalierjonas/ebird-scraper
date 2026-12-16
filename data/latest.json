@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T09:51:22.500236Z",
+  "timestamp": "2026-12-16T05:29:13.356894Z",
   "hotspot_id": "L197353",
   "observation_count": 2,
   "observations": [
@@ -15,9 +15,9 @@
       "observation_reviewed": true,
       "observation_valid": true,
       "observer_id": "Unknown",
-      "subspecies_common_name": "S416531894",
+      "subspecies_common_name": "S416531893",
       "how_many": 2,
-      "checklist_id": "S416531894"
+      "checklist_id": "S416531893"
     },
     {
       "species_common_name": "Black-capped Chickadee",
@@ -31,9 +31,9 @@
       "observation_reviewed": true,
       "observation_valid": true,
       "observer_id": "Unknown",
-      "subspecies_common_name": "S416531893",
+      "subspecies_common_name": "S416531894",
       "how_many": 2,
-      "checklist_id": "S416531893"
+      "checklist_id": "S416531894"
     }
   ]
 }
