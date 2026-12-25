@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T04:15:23.040059Z",
+  "timestamp": "2026-12-25T12:56:22.729232Z",
   "hotspot_id": "L197353",
   "observation_count": 9,
   "observations": [
@@ -31,9 +31,9 @@
       "observation_reviewed": true,
       "observation_valid": true,
       "observer_id": "Unknown",
-      "subspecies_common_name": "S418505542",
+      "subspecies_common_name": "S418531891",
       "how_many": 2,
-      "checklist_id": "S418505542"
+      "checklist_id": "S418531891"
     },
     {
       "species_common_name": "Black-capped Chickadee",
@@ -47,9 +47,9 @@
       "observation_reviewed": true,
       "observation_valid": true,
       "observer_id": "Unknown",
-      "subspecies_common_name": "S418531891",
+      "subspecies_common_name": "S418505542",
       "how_many": 2,
-      "checklist_id": "S418531891"
+      "checklist_id": "S418505542"
     },
     {
       "species_common_name": "Black-capped Chickadee",
@@ -66,54 +66,6 @@
       "subspecies_common_name": "S418479946",
       "how_many": 2,
       "checklist_id": "S418479946"
-    },
-    {
-      "species_common_name": "Black-capped Chickadee",
-      "species_scientific_name": "Poecile atricapillus",
-      "species_code": "bkcchi",
-      "location_name": "Sandy Hook",
-      "location_id": "L197353",
-      "latitude": 40.4392518,
-      "longitude": -73.9869263,
-      "observation_date": "2026-12-20 06:39",
-      "observation_reviewed": true,
-      "observation_valid": true,
-      "observer_id": "Unknown",
-      "subspecies_common_name": "S418485955",
-      "how_many": 2,
-      "checklist_id": "S418485955"
-    },
-    {
-      "species_common_name": "Black-capped Chickadee",
-      "species_scientific_name": "Poecile atricapillus",
-      "species_code": "bkcchi",
-      "location_name": "Sandy Hook",
-      "location_id": "L197353",
-      "latitude": 40.4392518,
-      "longitude": -73.9869263,
-      "observation_date": "2026-12-20 06:39",
-      "observation_reviewed": true,
-      "observation_valid": true,
-      "observer_id": "Unknown",
-      "subspecies_common_name": "S418506040",
-      "how_many": 2,
-      "checklist_id": "S418506040"
-    },
-    {
-      "species_common_name": "Black-capped Chickadee",
-      "species_scientific_name": "Poecile atricapillus",
-      "species_code": "bkcchi",
-      "location_name": "Sandy Hook",
-      "location_id": "L197353",
-      "latitude": 40.4392518,
-      "longitude": -73.9869263,
-      "observation_date": "2026-12-20 06:39",
-      "observation_reviewed": true,
-      "observation_valid": true,
-      "observer_id": "Unknown",
-      "subspecies_common_name": "S418507297",
-      "how_many": 2,
-      "checklist_id": "S418507297"
     },
     {
       "species_common_name": "Black-capped Chickadee",
@@ -146,6 +98,54 @@
       "subspecies_common_name": "S418548968",
       "how_many": 2,
       "checklist_id": "S418548968"
+    },
+    {
+      "species_common_name": "Black-capped Chickadee",
+      "species_scientific_name": "Poecile atricapillus",
+      "species_code": "bkcchi",
+      "location_name": "Sandy Hook",
+      "location_id": "L197353",
+      "latitude": 40.4392518,
+      "longitude": -73.9869263,
+      "observation_date": "2026-12-20 06:39",
+      "observation_reviewed": true,
+      "observation_valid": true,
+      "observer_id": "Unknown",
+      "subspecies_common_name": "S418507297",
+      "how_many": 2,
+      "checklist_id": "S418507297"
+    },
+    {
+      "species_common_name": "Black-capped Chickadee",
+      "species_scientific_name": "Poecile atricapillus",
+      "species_code": "bkcchi",
+      "location_name": "Sandy Hook",
+      "location_id": "L197353",
+      "latitude": 40.4392518,
+      "longitude": -73.9869263,
+      "observation_date": "2026-12-20 06:39",
+      "observation_reviewed": true,
+      "observation_valid": true,
+      "observer_id": "Unknown",
+      "subspecies_common_name": "S418485955",
+      "how_many": 2,
+      "checklist_id": "S418485955"
+    },
+    {
+      "species_common_name": "Black-capped Chickadee",
+      "species_scientific_name": "Poecile atricapillus",
+      "species_code": "bkcchi",
+      "location_name": "Sandy Hook",
+      "location_id": "L197353",
+      "latitude": 40.4392518,
+      "longitude": -73.9869263,
+      "observation_date": "2026-12-20 06:39",
+      "observation_reviewed": true,
+      "observation_valid": true,
+      "observer_id": "Unknown",
+      "subspecies_common_name": "S418506040",
+      "how_many": 2,
+      "checklist_id": "S418506040"
     }
   ]
 }
