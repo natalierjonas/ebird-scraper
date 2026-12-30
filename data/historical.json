@@ -258632,5 +258632,28 @@
     "hotspot_id": "L197353",
     "observation_count": 0,
     "observations": []
+  },
+  {
+    "timestamp": "2026-12-30T23:11:03.168193Z",
+    "hotspot_id": "L197353",
+    "observation_count": 1,
+    "observations": [
+      {
+        "species_common_name": "Lark Sparrow",
+        "species_scientific_name": "Chondestes grammacus",
+        "species_code": "larspa",
+        "location_name": "Sandy Hook",
+        "location_id": "L197353",
+        "latitude": 40.4392518,
+        "longitude": -73.9869263,
+        "observation_date": "2026-12-29 12:59",
+        "observation_reviewed": true,
+        "observation_valid": true,
+        "observer_id": "Unknown",
+        "subspecies_common_name": "S421206575",
+        "how_many": 1,
+        "checklist_id": "S421206575"
+      }
+    ]
   }
 ]
