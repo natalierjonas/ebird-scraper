@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T23:02:30.895602Z",
+  "timestamp": "2027-01-01T04:58:46.410120Z",
   "hotspot_id": "L197353",
   "observation_count": 2,
   "observations": [
@@ -12,8 +12,8 @@
       "latitude": 40.4392518,
       "longitude": -73.9869263,
       "observation_date": "2026-12-31 10:50",
-      "observation_reviewed": false,
-      "observation_valid": false,
+      "observation_reviewed": true,
+      "observation_valid": true,
       "observer_id": "Unknown",
       "subspecies_common_name": "S421577885",
       "how_many": 1,
